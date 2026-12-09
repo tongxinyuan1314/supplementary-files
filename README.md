@@ -1,0 +1,1 @@
+upplementary material for: Efficacy and Safety of Microneedling Radiofrequency With or Without Hyaluronic Acid Mesotherapy for Periorbital Static Wrinkles (Journal of Dermatological Treatment). This repository contains the completed CONSORT 2010 checklist referenced in the manuscript.
